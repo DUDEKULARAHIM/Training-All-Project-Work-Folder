@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls \"c:/Users/2478706/Desktop/MediCore/\")",
+      "Read(//c/Users/2478706/Desktop/MediCore/**)"
+    ]
+  }
+}

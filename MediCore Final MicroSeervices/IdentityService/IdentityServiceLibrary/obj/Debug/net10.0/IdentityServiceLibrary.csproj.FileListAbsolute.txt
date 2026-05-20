@@ -1,0 +1,70 @@
+C:\Users\2478502\Desktop\MediCore using MicroService\IdentityServiceLibrary\IdentityServiceLibrary\bin\Debug\net10.0\IdentityServiceLibrary.deps.json
+C:\Users\2478502\Desktop\MediCore using MicroService\IdentityServiceLibrary\IdentityServiceLibrary\bin\Debug\net10.0\IdentityServiceLibrary.runtimeconfig.json
+C:\Users\2478502\Desktop\MediCore using MicroService\IdentityServiceLibrary\IdentityServiceLibrary\bin\Debug\net10.0\IdentityServiceLibrary.dll
+C:\Users\2478502\Desktop\MediCore using MicroService\IdentityServiceLibrary\IdentityServiceLibrary\bin\Debug\net10.0\IdentityServiceLibrary.pdb
+C:\Users\2478502\Desktop\MediCore using MicroService\IdentityServiceLibrary\IdentityServiceLibrary\obj\Debug\net10.0\IdentityServiceLibrary.csproj.AssemblyReference.cache
+C:\Users\2478502\Desktop\MediCore using MicroService\IdentityServiceLibrary\IdentityServiceLibrary\obj\Debug\net10.0\IdentityServiceLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\2478502\Desktop\MediCore using MicroService\IdentityServiceLibrary\IdentityServiceLibrary\obj\Debug\net10.0\IdentityServiceLibrary.AssemblyInfoInputs.cache
+C:\Users\2478502\Desktop\MediCore using MicroService\IdentityServiceLibrary\IdentityServiceLibrary\obj\Debug\net10.0\IdentityServiceLibrary.AssemblyInfo.cs
+C:\Users\2478502\Desktop\MediCore using MicroService\IdentityServiceLibrary\IdentityServiceLibrary\obj\Debug\net10.0\IdentityServiceLibrary.csproj.CoreCompileInputs.cache
+C:\Users\2478502\Desktop\MediCore using MicroService\IdentityServiceLibrary\IdentityServiceLibrary\obj\Debug\net10.0\IdentityServiceLibrary.dll
+C:\Users\2478502\Desktop\MediCore using MicroService\IdentityServiceLibrary\IdentityServiceLibrary\obj\Debug\net10.0\refint\IdentityServiceLibrary.dll
+C:\Users\2478502\Desktop\MediCore using MicroService\IdentityServiceLibrary\IdentityServiceLibrary\obj\Debug\net10.0\IdentityServiceLibrary.pdb
+C:\Users\2478502\Desktop\MediCore using MicroService\IdentityServiceLibrary\IdentityServiceLibrary\obj\Debug\net10.0\IdentityServiceLibrary.genruntimeconfig.cache
+C:\Users\2478502\Desktop\MediCore using MicroService\IdentityServiceLibrary\IdentityServiceLibrary\obj\Debug\net10.0\ref\IdentityServiceLibrary.dll
+C:\Users\2478502\Desktop\MediCore using MicroService\IdentityService\IdentityServiceLibrary\bin\Debug\net10.0\IdentityServiceLibrary.deps.json
+C:\Users\2478502\Desktop\MediCore using MicroService\IdentityService\IdentityServiceLibrary\bin\Debug\net10.0\IdentityServiceLibrary.runtimeconfig.json
+C:\Users\2478502\Desktop\MediCore using MicroService\IdentityService\IdentityServiceLibrary\bin\Debug\net10.0\IdentityServiceLibrary.dll
+C:\Users\2478502\Desktop\MediCore using MicroService\IdentityService\IdentityServiceLibrary\bin\Debug\net10.0\IdentityServiceLibrary.pdb
+C:\Users\2478502\Desktop\MediCore using MicroService\IdentityService\IdentityServiceLibrary\obj\Debug\net10.0\IdentityServiceLibrary.csproj.AssemblyReference.cache
+C:\Users\2478502\Desktop\MediCore using MicroService\IdentityService\IdentityServiceLibrary\obj\Debug\net10.0\IdentityServiceLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\2478502\Desktop\MediCore using MicroService\IdentityService\IdentityServiceLibrary\obj\Debug\net10.0\IdentityServiceLibrary.AssemblyInfoInputs.cache
+C:\Users\2478502\Desktop\MediCore using MicroService\IdentityService\IdentityServiceLibrary\obj\Debug\net10.0\IdentityServiceLibrary.AssemblyInfo.cs
+C:\Users\2478502\Desktop\MediCore using MicroService\IdentityService\IdentityServiceLibrary\obj\Debug\net10.0\IdentityServiceLibrary.csproj.CoreCompileInputs.cache
+C:\Users\2478502\Desktop\MediCore using MicroService\IdentityService\IdentityServiceLibrary\obj\Debug\net10.0\IdentityServiceLibrary.dll
+C:\Users\2478502\Desktop\MediCore using MicroService\IdentityService\IdentityServiceLibrary\obj\Debug\net10.0\refint\IdentityServiceLibrary.dll
+C:\Users\2478502\Desktop\MediCore using MicroService\IdentityService\IdentityServiceLibrary\obj\Debug\net10.0\IdentityServiceLibrary.pdb
+C:\Users\2478502\Desktop\MediCore using MicroService\IdentityService\IdentityServiceLibrary\obj\Debug\net10.0\IdentityServiceLibrary.genruntimeconfig.cache
+C:\Users\2478502\Desktop\MediCore using MicroService\IdentityService\IdentityServiceLibrary\obj\Debug\net10.0\ref\IdentityServiceLibrary.dll
+C:\Users\2478502\Desktop\Medicore MicroService\IdentityService\IdentityServiceLibrary\bin\Debug\net10.0\IdentityServiceLibrary.deps.json
+C:\Users\2478502\Desktop\Medicore MicroService\IdentityService\IdentityServiceLibrary\bin\Debug\net10.0\IdentityServiceLibrary.runtimeconfig.json
+C:\Users\2478502\Desktop\Medicore MicroService\IdentityService\IdentityServiceLibrary\bin\Debug\net10.0\IdentityServiceLibrary.dll
+C:\Users\2478502\Desktop\Medicore MicroService\IdentityService\IdentityServiceLibrary\bin\Debug\net10.0\IdentityServiceLibrary.pdb
+C:\Users\2478502\Desktop\Medicore MicroService\IdentityService\IdentityServiceLibrary\obj\Debug\net10.0\IdentityServiceLibrary.csproj.AssemblyReference.cache
+C:\Users\2478502\Desktop\Medicore MicroService\IdentityService\IdentityServiceLibrary\obj\Debug\net10.0\IdentityServiceLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\2478502\Desktop\Medicore MicroService\IdentityService\IdentityServiceLibrary\obj\Debug\net10.0\IdentityServiceLibrary.AssemblyInfoInputs.cache
+C:\Users\2478502\Desktop\Medicore MicroService\IdentityService\IdentityServiceLibrary\obj\Debug\net10.0\IdentityServiceLibrary.AssemblyInfo.cs
+C:\Users\2478502\Desktop\Medicore MicroService\IdentityService\IdentityServiceLibrary\obj\Debug\net10.0\IdentityServiceLibrary.csproj.CoreCompileInputs.cache
+C:\Users\2478502\Desktop\Medicore MicroService\IdentityService\IdentityServiceLibrary\obj\Debug\net10.0\IdentityServiceLibrary.dll
+C:\Users\2478502\Desktop\Medicore MicroService\IdentityService\IdentityServiceLibrary\obj\Debug\net10.0\refint\IdentityServiceLibrary.dll
+C:\Users\2478502\Desktop\Medicore MicroService\IdentityService\IdentityServiceLibrary\obj\Debug\net10.0\IdentityServiceLibrary.pdb
+C:\Users\2478502\Desktop\Medicore MicroService\IdentityService\IdentityServiceLibrary\obj\Debug\net10.0\IdentityServiceLibrary.genruntimeconfig.cache
+C:\Users\2478502\Desktop\Medicore MicroService\IdentityService\IdentityServiceLibrary\obj\Debug\net10.0\ref\IdentityServiceLibrary.dll
+C:\Users\2478706\Desktop\MediCore\IdentityService\IdentityServiceLibrary\bin\Debug\net10.0\IdentityServiceLibrary.deps.json
+C:\Users\2478706\Desktop\MediCore\IdentityService\IdentityServiceLibrary\bin\Debug\net10.0\IdentityServiceLibrary.runtimeconfig.json
+C:\Users\2478706\Desktop\MediCore\IdentityService\IdentityServiceLibrary\bin\Debug\net10.0\IdentityServiceLibrary.dll
+C:\Users\2478706\Desktop\MediCore\IdentityService\IdentityServiceLibrary\bin\Debug\net10.0\IdentityServiceLibrary.pdb
+C:\Users\2478706\Desktop\MediCore\IdentityService\IdentityServiceLibrary\obj\Debug\net10.0\IdentityServiceLibrary.csproj.AssemblyReference.cache
+C:\Users\2478706\Desktop\MediCore\IdentityService\IdentityServiceLibrary\obj\Debug\net10.0\IdentityServiceLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\2478706\Desktop\MediCore\IdentityService\IdentityServiceLibrary\obj\Debug\net10.0\IdentityServiceLibrary.AssemblyInfoInputs.cache
+C:\Users\2478706\Desktop\MediCore\IdentityService\IdentityServiceLibrary\obj\Debug\net10.0\IdentityServiceLibrary.AssemblyInfo.cs
+C:\Users\2478706\Desktop\MediCore\IdentityService\IdentityServiceLibrary\obj\Debug\net10.0\IdentityServiceLibrary.csproj.CoreCompileInputs.cache
+C:\Users\2478706\Desktop\MediCore\IdentityService\IdentityServiceLibrary\obj\Debug\net10.0\IdentityServiceLibrary.dll
+C:\Users\2478706\Desktop\MediCore\IdentityService\IdentityServiceLibrary\obj\Debug\net10.0\refint\IdentityServiceLibrary.dll
+C:\Users\2478706\Desktop\MediCore\IdentityService\IdentityServiceLibrary\obj\Debug\net10.0\IdentityServiceLibrary.pdb
+C:\Users\2478706\Desktop\MediCore\IdentityService\IdentityServiceLibrary\obj\Debug\net10.0\IdentityServiceLibrary.genruntimeconfig.cache
+C:\Users\2478706\Desktop\MediCore\IdentityService\IdentityServiceLibrary\obj\Debug\net10.0\ref\IdentityServiceLibrary.dll
+C:\Users\2478502\Desktop\MediCore Frontend Backend\IdentityService\IdentityServiceLibrary\bin\Debug\net10.0\IdentityServiceLibrary.deps.json
+C:\Users\2478502\Desktop\MediCore Frontend Backend\IdentityService\IdentityServiceLibrary\bin\Debug\net10.0\IdentityServiceLibrary.runtimeconfig.json
+C:\Users\2478502\Desktop\MediCore Frontend Backend\IdentityService\IdentityServiceLibrary\bin\Debug\net10.0\IdentityServiceLibrary.dll
+C:\Users\2478502\Desktop\MediCore Frontend Backend\IdentityService\IdentityServiceLibrary\bin\Debug\net10.0\IdentityServiceLibrary.pdb
+C:\Users\2478502\Desktop\MediCore Frontend Backend\IdentityService\IdentityServiceLibrary\obj\Debug\net10.0\IdentityServiceLibrary.csproj.AssemblyReference.cache
+C:\Users\2478502\Desktop\MediCore Frontend Backend\IdentityService\IdentityServiceLibrary\obj\Debug\net10.0\IdentityServiceLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\2478502\Desktop\MediCore Frontend Backend\IdentityService\IdentityServiceLibrary\obj\Debug\net10.0\IdentityServiceLibrary.AssemblyInfoInputs.cache
+C:\Users\2478502\Desktop\MediCore Frontend Backend\IdentityService\IdentityServiceLibrary\obj\Debug\net10.0\IdentityServiceLibrary.AssemblyInfo.cs
+C:\Users\2478502\Desktop\MediCore Frontend Backend\IdentityService\IdentityServiceLibrary\obj\Debug\net10.0\IdentityServiceLibrary.csproj.CoreCompileInputs.cache
+C:\Users\2478502\Desktop\MediCore Frontend Backend\IdentityService\IdentityServiceLibrary\obj\Debug\net10.0\IdentityServiceLibrary.dll
+C:\Users\2478502\Desktop\MediCore Frontend Backend\IdentityService\IdentityServiceLibrary\obj\Debug\net10.0\refint\IdentityServiceLibrary.dll
+C:\Users\2478502\Desktop\MediCore Frontend Backend\IdentityService\IdentityServiceLibrary\obj\Debug\net10.0\IdentityServiceLibrary.pdb
+C:\Users\2478502\Desktop\MediCore Frontend Backend\IdentityService\IdentityServiceLibrary\obj\Debug\net10.0\IdentityServiceLibrary.genruntimeconfig.cache
+C:\Users\2478502\Desktop\MediCore Frontend Backend\IdentityService\IdentityServiceLibrary\obj\Debug\net10.0\ref\IdentityServiceLibrary.dll

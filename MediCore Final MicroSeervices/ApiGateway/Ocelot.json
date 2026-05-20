@@ -1,0 +1,242 @@
+{
+    "Routes": [
+        {
+            "UpstreamPathTemplate": "/api/User/{everything}",
+            "UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE" ],
+            "DownstreamPathTemplate": "/api/User/{everything}",
+            "DownstreamScheme": "http",
+            "DownstreamHostAndPorts": [
+                {
+                    "Host": "localhost",
+                    "Port": 5001
+                }
+            ],
+            "AuthenticationOptions": { "AuthenticationProviderKey": "Bearer" },
+            "SwaggerKey": "identity"
+        },
+        {
+            "UpstreamPathTemplate": "/api/Auth/{everything}",
+            "UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE" ],
+            "DownstreamPathTemplate": "/api/Auth/{everything}",
+            "DownstreamScheme": "http",
+            "DownstreamHostAndPorts": [
+                {
+                    "Host": "localhost",
+                    "Port": 5001
+                }
+            ],
+            "SwaggerKey": "identity"
+        },
+        {
+            "UpstreamPathTemplate": "/api/Patient/{everything}",
+            "UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE" ],
+            "DownstreamPathTemplate": "/api/Patient/{everything}",
+            "DownstreamScheme": "http",
+            "DownstreamHostAndPorts": [
+                {
+                    "Host": "localhost",
+                    "Port": 5002
+                }
+            ],
+            "AuthenticationOptions": { "AuthenticationProviderKey": "Bearer" },
+            "SwaggerKey": "patient"
+        },
+        {
+            "UpstreamPathTemplate": "/api/PatientDocument/{everything}",
+            "UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE" ],
+            "DownstreamPathTemplate": "/api/PatientDocument/{everything}",
+            "DownstreamScheme": "http",
+            "DownstreamHostAndPorts": [
+                {
+                    "Host": "localhost",
+                    "Port": 5002
+                }
+            ],
+            "AuthenticationOptions": { "AuthenticationProviderKey": "Bearer" },
+            "SwaggerKey": "patient"
+        },
+        {
+            "UpstreamPathTemplate": "/api/appointments/{everything}",
+            "UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE" ],
+            "DownstreamPathTemplate": "/api/appointments/{everything}",
+            "DownstreamScheme": "http",
+            "DownstreamHostAndPorts": [
+                {
+                    "Host": "localhost",
+                    "Port": 5003
+                }
+            ],
+            "AuthenticationOptions": { "AuthenticationProviderKey": "Bearer" },
+            "SwaggerKey": "appointment"
+        },
+        {
+            "UpstreamPathTemplate": "/api/schedules/{everything}",
+            "UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE" ],
+            "DownstreamPathTemplate": "/api/schedules/{everything}",
+            "DownstreamScheme": "http",
+            "DownstreamHostAndPorts": [
+                {
+                    "Host": "localhost",
+                    "Port": 5003
+                }
+            ],
+            "AuthenticationOptions": { "AuthenticationProviderKey": "Bearer" },
+            "SwaggerKey": "appointment"
+        },
+        {
+            "UpstreamPathTemplate": "/api/emr/{everything}",
+            "UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE" ],
+            "DownstreamPathTemplate": "/api/emr/{everything}",
+            "DownstreamScheme": "http",
+            "DownstreamHostAndPorts": [
+                {
+                    "Host": "localhost",
+                    "Port": 5004
+                }
+            ],
+            "AuthenticationOptions": { "AuthenticationProviderKey": "Bearer" },
+            "SwaggerKey": "emr"
+        },
+        {
+            "UpstreamPathTemplate": "/api/pharmacy/{everything}",
+            "UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE" ],
+            "DownstreamPathTemplate": "/api/pharmacy/{everything}",
+            "DownstreamScheme": "http",
+            "DownstreamHostAndPorts": [
+                {
+                    "Host": "localhost",
+                    "Port": 5005
+                }
+            ],
+            "AuthenticationOptions": { "AuthenticationProviderKey": "Bearer" },
+            "SwaggerKey": "pharmacy"
+        },
+        {
+            "UpstreamPathTemplate": "/api/lab/{everything}",
+            "UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE" ],
+            "DownstreamPathTemplate": "/api/lab/{everything}",
+            "DownstreamScheme": "http",
+            "DownstreamHostAndPorts": [
+                {
+                    "Host": "localhost",
+                    "Port": 5006
+                }
+            ],
+            "AuthenticationOptions": { "AuthenticationProviderKey": "Bearer" },
+            "SwaggerKey": "lab"
+        },
+        {
+            "UpstreamPathTemplate": "/api/billing/{everything}",
+            "UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE" ],
+            "DownstreamPathTemplate": "/api/billing/{everything}",
+            "DownstreamScheme": "http",
+            "DownstreamHostAndPorts": [
+                {
+                    "Host": "localhost",
+                    "Port": 5007
+                }
+            ],
+            "AuthenticationOptions": { "AuthenticationProviderKey": "Bearer" },
+            "SwaggerKey": "billing"
+        },
+        {
+            "UpstreamPathTemplate": "/api/compliance/{everything}",
+            "UpstreamHttpMethod": [ "GET", "POST", "PUT", "DELETE" ],
+            "DownstreamPathTemplate": "/api/compliance/{everything}",
+            "DownstreamScheme": "http",
+            "DownstreamHostAndPorts": [
+                {
+                    "Host": "localhost",
+                    "Port": 5008
+                }
+            ],
+            "AuthenticationOptions": { "AuthenticationProviderKey": "Bearer" },
+            "SwaggerKey": "compliance"
+        }
+    ],
+    "SwaggerEndPoints": [
+        {
+            "Key": "identity",
+            "Config": [
+                {
+                    "Name": "Identity Service",
+                    "Version": "v1",
+                    "Url": "http://localhost:5001/swagger/v1/swagger.json"
+                }
+            ]
+        },
+        {
+            "Key": "patient",
+            "Config": [
+                {
+                    "Name": "Patient Service",
+                    "Version": "v1",
+                    "Url": "http://localhost:5002/swagger/v1/swagger.json"
+                }
+            ]
+        },
+        {
+            "Key": "appointment",
+            "Config": [
+                {
+                    "Name": "Appointment Service",
+                    "Version": "v1",
+                    "Url": "http://localhost:5003/swagger/v1/swagger.json"
+                }
+            ]
+        },
+        {
+            "Key": "emr",
+            "Config": [
+                {
+                    "Name": "EMR Service",
+                    "Version": "v1",
+                    "Url": "http://localhost:5004/swagger/v1/swagger.json"
+                }
+            ]
+        },
+        {
+            "Key": "pharmacy",
+            "Config": [
+                {
+                    "Name": "Pharmacy Service",
+                    "Version": "v1",
+                    "Url": "http://localhost:5005/swagger/v1/swagger.json"
+                }
+            ]
+        },
+        {
+            "Key": "lab",
+            "Config": [
+                {
+                    "Name": "Lab Service",
+                    "Version": "v1",
+                    "Url": "http://localhost:5006/swagger/v1/swagger.json"
+                }
+            ]
+        },
+        {
+            "Key": "billing",
+            "Config": [
+                {
+                    "Name": "Billing Service",
+                    "Version": "v1",
+                    "Url": "http://localhost:5007/swagger/v1/swagger.json"
+                }
+            ]
+        },
+        {
+            "Key": "compliance",
+            "Config": [
+                {
+                    "Name": "Compliance Service",
+                    "Version": "v1",
+                    "Url": "http://localhost:5008/swagger/v1/swagger.json"
+                }
+            ]
+        }
+    ],
+    "GlobalConfiguration": {
+        "BaseUrl": "http://localhost:5000"
+    }
+}

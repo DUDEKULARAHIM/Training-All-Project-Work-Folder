@@ -1,0 +1,366 @@
+<div class="space-y-6">
+
+  <!-- Header -->
+  <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+    <div>
+      <h1 class="text-2xl font-bold text-slate-900 dark:text-white tracking-tight">Billing</h1>
+      <p class="text-slate-600 dark:text-slate-400 text-sm mt-1">Bills, payments and insurance claims</p>
+    </div>
+    @if (isFinance() || isAdmin()) {
+      <button (click)="showBillForm.set(!showBillForm())"
+              class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-700 dark:bg-brand-500 dark:hover:bg-brand-400
+                     text-white font-semibold text-sm transition shrink-0">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"/>
+        </svg>
+        {{ showBillForm() ? 'Cancel' : 'New Bill' }}
+      </button>
+    }
+  </div>
+
+  <!-- Create Bill Form -->
+  @if (showBillForm()) {
+    <div class="rounded-2xl border border-brand-300 dark:border-brand-500/30 bg-white dark:bg-slate-900 p-6">
+      <h2 class="text-base font-semibold text-slate-900 dark:text-white mb-5">Create New Bill</h2>
+      <form [formGroup]="billForm" (ngSubmit)="createBill()" class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+        <div>
+          <label class="block text-xs font-medium text-slate-600 dark:text-slate-400 mb-1.5">Patient ID</label>
+          <input formControlName="patientID" type="text" placeholder="Patient UUID"
+                 class="w-full px-3 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-300 dark:border-slate-700/50
+                        text-slate-900 dark:text-slate-100 text-sm placeholder-slate-400 dark:placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-brand-500/30 focus:border-brand-500 transition"/>
+        </div>
+        <div>
+          <label class="block text-xs font-medium text-slate-600 dark:text-slate-400 mb-1.5">Amount ()</label>
+          <input formControlName="amount" type="number" step="0.01" min="0"
+                 class="w-full px-3 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-300 dark:border-slate-700/50
+                        text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500/30 focus:border-brand-500 transition"/>
+        </div>
+        <div>
+          <label class="block text-xs font-medium text-slate-600 dark:text-slate-400 mb-1.5">Description</label>
+          <input formControlName="description" type="text" placeholder="Service description"
+                 class="w-full px-3 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-300 dark:border-slate-700/50
+                        text-slate-900 dark:text-slate-100 text-sm placeholder-slate-400 dark:placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-brand-500/30 focus:border-brand-500 transition"/>
+        </div>
+        <div class="sm:col-span-3">
+          <button type="submit" [disabled]="formLoading()"
+                  class="px-5 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-700 dark:bg-brand-500 dark:hover:bg-brand-400 disabled:opacity-50
+                         text-white font-semibold text-sm transition inline-flex items-center gap-2">
+            @if (formLoading()) {
+              <svg class="w-4 h-4 animate-spin" fill="none" viewBox="0 0 24 24">
+                <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"/>
+                <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4z"/>
+              </svg>
+            }
+            {{ formLoading() ? 'Creating…' : 'Create Bill' }}
+          </button>
+        </div>
+      </form>
+    </div>
+  }
+
+  <!-- Main Grid -->
+  <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+
+    <!-- Bills List -->
+    <div class="lg:col-span-1 rounded-2xl border border-slate-200 dark:border-slate-800/70 overflow-hidden">
+      <div class="px-4 py-3 bg-slate-800/30 border-b border-slate-200 dark:border-slate-800/70">
+        <h2 class="text-sm font-semibold text-slate-800 dark:text-slate-200">
+          Bills <span class="text-slate-500 font-normal">({{ bills().length }})</span>
+        </h2>
+      </div>
+      @if (loading()) {
+        <div class="p-8 text-center">
+          <svg class="w-6 h-6 text-brand-600 dark:text-brand-400 animate-spin mx-auto" fill="none" viewBox="0 0 24 24">
+            <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"/>
+            <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4z"/>
+          </svg>
+        </div>
+      } @else if (bills().length === 0) {
+        <div class="p-8 text-center text-slate-500 text-sm">No bills found.</div>
+      } @else {
+        <div class="divide-y divide-slate-800/50 overflow-y-auto max-h-125">
+          @for (bill of bills(); track bill.billID) {
+            <button (click)="selectBill(bill)"
+                    class="w-full text-left px-4 py-3 hover:bg-slate-800/30 transition-colors"
+                    [ngClass]="selectedBill()?.billID === bill.billID ? 'bg-brand-600 dark:bg-brand-500/10 border-l-2 border-cyan-500' : ''">
+              <div class="flex items-start justify-between gap-2">
+                <div class="min-w-0">
+                  <p class="text-sm font-semibold text-slate-900 dark:text-slate-100">₹{{ bill.amount.toFixed(2) }}</p>
+                  <p class="text-xs text-slate-500 mt-0.5 truncate">{{ bill.description }}</p>
+                  <p class="text-xs text-slate-600 mt-0.5 truncate">{{ bill.patientID }}</p>
+                </div>
+                <span [class]="'text-xs px-2 py-0.5 rounded-full ring-1 shrink-0 ' + getBillStatusClass(bill.status)">
+                  {{ bill.status }}
+                </span>
+              </div>
+            </button>
+          }
+        </div>
+      }
+    </div>
+
+    <!-- Bill Detail -->
+    <div class="lg:col-span-2 space-y-4">
+      @if (selectedBill(); as bill) {
+
+        <!-- Bill Info -->
+        <div class="rounded-2xl border border-slate-200 dark:border-slate-800/70 bg-white dark:bg-slate-900 p-6">
+          <div class="flex items-start justify-between mb-5">
+            <div>
+              <h2 class="text-base font-semibold text-slate-900 dark:text-white">Bill Details</h2>
+              <p class="text-xs font-mono text-slate-500 mt-0.5">{{ bill.billID }}</p>
+            </div>
+            <span [class]="'text-xs px-2.5 py-1 rounded-full ring-1 ' + getBillStatusClass(bill.status)">
+              {{ bill.status }}
+            </span>
+          </div>
+
+          <!-- Amounts -->
+          <div class="grid grid-cols-3 gap-4 mb-5">
+            <div class="p-3 rounded-xl bg-slate-800/40 text-center">
+              <p class="text-xs text-slate-500 mb-1">Total</p>
+              <p class="text-lg font-bold text-slate-900 dark:text-white">₹{{ bill.amount.toFixed(2) }}</p>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-800/40 text-center">
+              <p class="text-xs text-slate-500 mb-1">Paid</p>
+              <p class="text-lg font-bold text-emerald-400">₹{{ bill.paidAmount.toFixed(2) }}</p>
+            </div>
+            <div class="p-3 rounded-xl bg-slate-800/40 text-center">
+              <p class="text-xs text-slate-500 mb-1">Balance</p>
+              <p class="text-lg font-bold" [class]="bill.amount - bill.paidAmount > 0 ? 'text-red-400' : 'text-emerald-400'">
+                ₹{{ (bill.amount - bill.paidAmount).toFixed(2) }}
+              </p>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 gap-4 text-sm mb-5">
+            @if (isPatient()) {
+              <div>
+                <p class="text-xs font-medium text-slate-500 uppercase tracking-wider">Patient</p>
+                <p class="text-slate-800 dark:text-slate-200 mt-1 text-xs font-mono truncate">{{ bill.patientID }}</p>
+              </div>
+            } @else {
+              <div class="col-span-2 rounded-xl border border-slate-200 dark:border-slate-800/70 bg-slate-50 dark:bg-slate-800/30 p-4">
+                <div class="flex items-center justify-between mb-3">
+                  <p class="text-xs font-semibold text-slate-500 uppercase tracking-wider">Patient Details</p>
+                  @if (selectedPatient(); as pt) {
+                    <span [class]="'text-[10px] px-2 py-0.5 rounded-full ring-1 ' +
+                      (pt.status ? 'bg-emerald-500/15 text-emerald-400 ring-emerald-500/30'
+                                 : 'bg-slate-500/15 text-slate-400 ring-slate-500/30')">
+                      {{ pt.status ? 'Active' : 'Inactive' }}
+                    </span>
+                  }
+                </div>
+
+                @if (patientLoading()) {
+                  <div class="flex items-center gap-2 text-xs text-slate-500">
+                    <svg class="w-4 h-4 animate-spin" fill="none" viewBox="0 0 24 24">
+                      <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"/>
+                      <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4z"/>
+                    </svg>
+                    Loading patient…
+                  </div>
+                } @else if (selectedPatient(); as pt) {
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-4 gap-y-2 text-sm">
+                    <div>
+                      <p class="text-[10px] uppercase tracking-wider text-slate-500">Name</p>
+                      <p class="text-slate-800 dark:text-slate-200">{{ pt.name || '—' }}</p>
+                    </div>
+                    <div>
+                      <p class="text-[10px] uppercase tracking-wider text-slate-500">Email</p>
+                      <p class="text-slate-800 dark:text-slate-200 truncate">{{ pt.email || '—' }}</p>
+                    </div>
+                    <div>
+                      <p class="text-[10px] uppercase tracking-wider text-slate-500">Phone</p>
+                      <p class="text-slate-800 dark:text-slate-200">{{ pt.phone || '—' }}</p>
+                    </div>
+                    <div>
+                      <p class="text-[10px] uppercase tracking-wider text-slate-500">Date of Birth</p>
+                      <p class="text-slate-800 dark:text-slate-200">{{ pt.dob ? (pt.dob | date:'mediumDate') : '—' }}</p>
+                    </div>
+                    <div>
+                      <p class="text-[10px] uppercase tracking-wider text-slate-500">Gender</p>
+                      <p class="text-slate-800 dark:text-slate-200">{{ pt.gender || '—' }}</p>
+                    </div>
+                    <div>
+                      <p class="text-[10px] uppercase tracking-wider text-slate-500">Insurance ID</p>
+                      <p class="text-slate-800 dark:text-slate-200 text-xs font-mono truncate">{{ pt.insuranceID || '—' }}</p>
+                    </div>
+                    <div class="sm:col-span-2">
+                      <p class="text-[10px] uppercase tracking-wider text-slate-500">Address</p>
+                      <p class="text-slate-800 dark:text-slate-200">{{ pt.address || '—' }}</p>
+                    </div>
+                    <div class="sm:col-span-2">
+                      <p class="text-[10px] uppercase tracking-wider text-slate-500">Patient ID</p>
+                      <p class="text-slate-600 dark:text-slate-400 text-xs font-mono truncate">{{ pt.patientID }}</p>
+                    </div>
+                  </div>
+                } @else {
+                  <div class="text-xs text-slate-500">
+                    Patient details unavailable.
+                    <span class="font-mono">{{ bill.patientID }}</span>
+                  </div>
+                }
+              </div>
+            }
+            <div class="col-span-2">
+              <p class="text-xs font-medium text-slate-500 uppercase tracking-wider">Description</p>
+              <p class="text-slate-800 dark:text-slate-200 mt-1">{{ bill.description }}</p>
+            </div>
+          </div>
+
+          <!-- Action Buttons -->
+          <div class="flex flex-wrap items-center gap-2 pt-4 border-t border-slate-200 dark:border-slate-800/70">
+            @if (isPatient() || isFinance()) {
+              <button (click)="showPaymentForm.set(!showPaymentForm())"
+                      [disabled]="isBillFullyPaid(bill)"
+                      class="px-3 py-1.5 rounded-lg text-xs font-medium transition
+                             bg-emerald-500/15 text-emerald-400 hover:bg-emerald-500/25
+                             disabled:opacity-50 disabled:hover:bg-emerald-500/15 disabled:cursor-not-allowed">
+                Make Payment
+              </button>
+            }
+            @if (isPatient()) {
+              <button (click)="showClaimForm.set(!showClaimForm())"
+                      [disabled]="isBillFullyPaid(bill)"
+                      class="px-3 py-1.5 rounded-lg text-xs font-medium transition
+                             bg-blue-500/15 text-blue-400 hover:bg-blue-500/25
+                             disabled:opacity-50 disabled:hover:bg-blue-500/15 disabled:cursor-not-allowed">
+                Submit Insurance Claim
+              </button>
+            }
+            <!-- "Paid" badge — matches the green Completed pill used in Payment History -->
+            @if (isBillFullyPaid(bill)) {
+              <span class="ml-auto inline-flex items-center gap-1.5 text-xs px-2.5 py-0.5 rounded-full ring-1
+                           bg-emerald-500/15 text-emerald-400 ring-emerald-500/30">
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"/>
+                </svg>
+                Paid
+              </span>
+            }
+          </div>
+
+          <!-- Payment Form -->
+          @if (showPaymentForm()) {
+            <div class="mt-4 p-4 rounded-xl border border-emerald-500/20 bg-emerald-500/5">
+              <h4 class="text-xs font-semibold text-slate-300 mb-3">Make Payment</h4>
+              <form [formGroup]="paymentForm" (ngSubmit)="makePayment()" class="grid grid-cols-2 gap-3">
+                <div>
+                  <label class="block text-xs font-medium text-slate-600 dark:text-slate-400 mb-1">Amount ($)</label>
+                  <input formControlName="amount" type="number" step="0.01" min="0"
+                         class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-300 dark:border-slate-700/50
+                                text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500/50 transition"/>
+                </div>
+                <div>
+                  <label class="block text-xs font-medium text-slate-600 dark:text-slate-400 mb-1">Method</label>
+                  <select formControlName="method"
+                          class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-300 dark:border-slate-700/50
+                                 text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500/50 transition">
+                    @for (m of paymentMethods; track m.value) {
+                      <option [ngValue]="m.value" class="bg-slate-800">{{ m.label }}</option>
+                    }
+                  </select>
+                </div>
+                <div class="col-span-2">
+                  <button type="submit" [disabled]="formLoading()"
+                          class="px-4 py-2 rounded-xl bg-emerald-500 hover:bg-emerald-400 disabled:opacity-50
+                                 text-white font-semibold text-sm transition">
+                    {{ formLoading() ? 'Processing…' : 'Pay' }}
+                  </button>
+                </div>
+              </form>
+            </div>
+          }
+
+          <!-- Claim Form -->
+          @if (showClaimForm()) {
+            <div class="mt-4 p-4 rounded-xl border border-blue-500/20 bg-blue-500/5">
+              <h4 class="text-xs font-semibold text-slate-300 mb-3">Submit Insurance Claim</h4>
+              <form [formGroup]="claimForm" (ngSubmit)="submitClaim()" class="grid grid-cols-2 gap-3">
+                <div>
+                  <label class="block text-xs font-medium text-slate-600 dark:text-slate-400 mb-1">Insurance ID</label>
+                  <input formControlName="insuranceID" type="text"
+                         class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-300 dark:border-slate-700/50
+                                text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500/50 transition"/>
+                </div>
+                <div>
+                  <label class="block text-xs font-medium text-slate-600 dark:text-slate-400 mb-1">Claimed Amount ($)</label>
+                  <input formControlName="claimedAmount" type="number" step="0.01"
+                         class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-300 dark:border-slate-700/50
+                                text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500/50 transition"/>
+                </div>
+                <div class="col-span-2">
+                  <button type="submit" [disabled]="formLoading()"
+                          class="px-4 py-2 rounded-xl bg-blue-500 hover:bg-blue-400 disabled:opacity-50
+                                 text-slate-900 dark:text-white font-semibold text-sm transition">
+                    {{ formLoading() ? 'Submitting…' : 'Submit Claim' }}
+                  </button>
+                </div>
+              </form>
+            </div>
+          }
+        </div>
+
+        <!-- Payment History -->
+        <div class="rounded-2xl border border-slate-200 dark:border-slate-800/70 bg-white dark:bg-slate-900 p-6">
+          <h3 class="text-sm font-semibold text-slate-900 dark:text-white mb-4">
+            Payment History <span class="text-slate-500 font-normal">({{ payments().length }})</span>
+          </h3>
+          @if (payments().length === 0) {
+            <p class="text-slate-500 text-sm">No payments yet.</p>
+          } @else {
+            <div class="space-y-2">
+              @for (p of payments(); track p.paymentID) {
+                <div class="flex items-center justify-between p-3 rounded-xl bg-slate-800/40 text-sm">
+                  <div>
+                    <p class="font-semibold text-slate-900 dark:text-slate-100">₹{{ p.amount.toFixed(2) }}</p>
+                    <p class="text-xs text-slate-600 dark:text-slate-400 mt-0.5">{{ getPaymentMethodLabel(p.method) }}  {{ p.paidAt | date:'short' }}</p>
+                  </div>
+                  <span [class]="'text-xs px-2.5 py-0.5 rounded-full ring-1 ' +
+                    (p.status === 'Completed' ? 'bg-emerald-500/15 text-emerald-400 ring-emerald-500/30'
+                                              : 'bg-yellow-500/15 text-yellow-400 ring-yellow-500/30')">
+                    {{ p.status }}
+                  </span>
+                </div>
+              }
+            </div>
+          }
+        </div>
+
+      } @else {
+        <div class="rounded-2xl border border-slate-200 dark:border-slate-800/70 bg-white dark:bg-slate-900 flex items-center justify-center h-64">
+          <div class="text-center text-slate-500">
+            <svg class="w-12 h-12 mx-auto mb-3 opacity-30" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                    d="M2.25 8.25h19.5M2.25 9h19.5m-16.5 5.25h6m-6 2.25h3m-3.75 3h15a2.25 2.25 0 002.25-2.25V6.75A2.25 2.25
+                       0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25v10.5A2.25 2.25 0 004.5 19.5z"/>
+            </svg>
+            <p class="text-sm">Select a bill to view details</p>
+          </div>
+        </div>
+      }
+    </div>
+  </div>
+</div>
+
+<!-- Toast -->
+@if (success()) {
+  <div class="fixed bottom-6 right-6 z-50 flex items-center gap-3 px-4 py-3 rounded-xl shadow-2xl
+              border border-emerald-500/30 bg-emerald-500/20 backdrop-blur-md text-sm font-medium text-emerald-300">
+    <svg class="w-5 h-5 text-emerald-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+    </svg>
+    {{ success() }}
+  </div>
+}
+@if (error()) {
+  <div class="fixed bottom-6 right-6 z-50 flex items-center gap-3 px-4 py-3 rounded-xl shadow-2xl
+              border border-red-500/30 bg-red-500/20 backdrop-blur-md text-sm font-medium text-red-300">
+    <svg class="w-5 h-5 text-red-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round"
+            d="M12 9v3.75m9-.75a9 9 0 11-18 0 9 9 0 0118 0zm-9 3.75h.008v.008H12v-.008z"/>
+    </svg>
+    {{ error() }}
+  </div>
+}

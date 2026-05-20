@@ -1,0 +1,56 @@
+C:\Users\2478502\Desktop\MediCore using MicroService\PatientService\PatientLibrary\bin\Debug\net10.0\PatientLibrary.deps.json
+C:\Users\2478502\Desktop\MediCore using MicroService\PatientService\PatientLibrary\bin\Debug\net10.0\PatientLibrary.dll
+C:\Users\2478502\Desktop\MediCore using MicroService\PatientService\PatientLibrary\bin\Debug\net10.0\PatientLibrary.pdb
+C:\Users\2478502\Desktop\MediCore using MicroService\PatientService\PatientLibrary\obj\Debug\net10.0\PatientLibrary.csproj.AssemblyReference.cache
+C:\Users\2478502\Desktop\MediCore using MicroService\PatientService\PatientLibrary\obj\Debug\net10.0\PatientLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\2478502\Desktop\MediCore using MicroService\PatientService\PatientLibrary\obj\Debug\net10.0\PatientLibrary.AssemblyInfoInputs.cache
+C:\Users\2478502\Desktop\MediCore using MicroService\PatientService\PatientLibrary\obj\Debug\net10.0\PatientLibrary.AssemblyInfo.cs
+C:\Users\2478502\Desktop\MediCore using MicroService\PatientService\PatientLibrary\obj\Debug\net10.0\PatientLibrary.csproj.CoreCompileInputs.cache
+C:\Users\2478502\Desktop\MediCore using MicroService\PatientService\PatientLibrary\obj\Debug\net10.0\PatientLibrary.dll
+C:\Users\2478502\Desktop\MediCore using MicroService\PatientService\PatientLibrary\obj\Debug\net10.0\refint\PatientLibrary.dll
+C:\Users\2478502\Desktop\MediCore using MicroService\PatientService\PatientLibrary\obj\Debug\net10.0\PatientLibrary.pdb
+C:\Users\2478502\Desktop\MediCore using MicroService\PatientService\PatientLibrary\obj\Debug\net10.0\ref\PatientLibrary.dll
+C:\Users\2478502\Desktop\MediCore using MicroService\PatientService\PatientLibrary\bin\Debug\net10.0\PatientLibrary.runtimeconfig.json
+C:\Users\2478502\Desktop\MediCore using MicroService\PatientService\PatientLibrary\obj\Debug\net10.0\PatientLibrary.genruntimeconfig.cache
+C:\Users\2478502\Desktop\Medicore MicroService\PatientService\PatientLibrary\bin\Debug\net10.0\PatientLibrary.deps.json
+C:\Users\2478502\Desktop\Medicore MicroService\PatientService\PatientLibrary\bin\Debug\net10.0\PatientLibrary.runtimeconfig.json
+C:\Users\2478502\Desktop\Medicore MicroService\PatientService\PatientLibrary\bin\Debug\net10.0\PatientLibrary.dll
+C:\Users\2478502\Desktop\Medicore MicroService\PatientService\PatientLibrary\bin\Debug\net10.0\PatientLibrary.pdb
+C:\Users\2478502\Desktop\Medicore MicroService\PatientService\PatientLibrary\obj\Debug\net10.0\PatientLibrary.csproj.AssemblyReference.cache
+C:\Users\2478502\Desktop\Medicore MicroService\PatientService\PatientLibrary\obj\Debug\net10.0\PatientLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\2478502\Desktop\Medicore MicroService\PatientService\PatientLibrary\obj\Debug\net10.0\PatientLibrary.AssemblyInfoInputs.cache
+C:\Users\2478502\Desktop\Medicore MicroService\PatientService\PatientLibrary\obj\Debug\net10.0\PatientLibrary.AssemblyInfo.cs
+C:\Users\2478502\Desktop\Medicore MicroService\PatientService\PatientLibrary\obj\Debug\net10.0\PatientLibrary.csproj.CoreCompileInputs.cache
+C:\Users\2478502\Desktop\Medicore MicroService\PatientService\PatientLibrary\obj\Debug\net10.0\PatientLibrary.dll
+C:\Users\2478502\Desktop\Medicore MicroService\PatientService\PatientLibrary\obj\Debug\net10.0\refint\PatientLibrary.dll
+C:\Users\2478502\Desktop\Medicore MicroService\PatientService\PatientLibrary\obj\Debug\net10.0\PatientLibrary.pdb
+C:\Users\2478502\Desktop\Medicore MicroService\PatientService\PatientLibrary\obj\Debug\net10.0\PatientLibrary.genruntimeconfig.cache
+C:\Users\2478502\Desktop\Medicore MicroService\PatientService\PatientLibrary\obj\Debug\net10.0\ref\PatientLibrary.dll
+C:\Users\2478706\Desktop\MediCore\PatientService\PatientLibrary\bin\Debug\net10.0\PatientLibrary.deps.json
+C:\Users\2478706\Desktop\MediCore\PatientService\PatientLibrary\bin\Debug\net10.0\PatientLibrary.runtimeconfig.json
+C:\Users\2478706\Desktop\MediCore\PatientService\PatientLibrary\bin\Debug\net10.0\PatientLibrary.dll
+C:\Users\2478706\Desktop\MediCore\PatientService\PatientLibrary\bin\Debug\net10.0\PatientLibrary.pdb
+C:\Users\2478706\Desktop\MediCore\PatientService\PatientLibrary\obj\Debug\net10.0\PatientLibrary.csproj.AssemblyReference.cache
+C:\Users\2478706\Desktop\MediCore\PatientService\PatientLibrary\obj\Debug\net10.0\PatientLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\2478706\Desktop\MediCore\PatientService\PatientLibrary\obj\Debug\net10.0\PatientLibrary.AssemblyInfoInputs.cache
+C:\Users\2478706\Desktop\MediCore\PatientService\PatientLibrary\obj\Debug\net10.0\PatientLibrary.AssemblyInfo.cs
+C:\Users\2478706\Desktop\MediCore\PatientService\PatientLibrary\obj\Debug\net10.0\PatientLibrary.csproj.CoreCompileInputs.cache
+C:\Users\2478706\Desktop\MediCore\PatientService\PatientLibrary\obj\Debug\net10.0\PatientLibrary.dll
+C:\Users\2478706\Desktop\MediCore\PatientService\PatientLibrary\obj\Debug\net10.0\refint\PatientLibrary.dll
+C:\Users\2478706\Desktop\MediCore\PatientService\PatientLibrary\obj\Debug\net10.0\PatientLibrary.pdb
+C:\Users\2478706\Desktop\MediCore\PatientService\PatientLibrary\obj\Debug\net10.0\PatientLibrary.genruntimeconfig.cache
+C:\Users\2478706\Desktop\MediCore\PatientService\PatientLibrary\obj\Debug\net10.0\ref\PatientLibrary.dll
+C:\Users\2478502\Desktop\MediCore Frontend Backend\PatientService\PatientLibrary\bin\Debug\net10.0\PatientLibrary.deps.json
+C:\Users\2478502\Desktop\MediCore Frontend Backend\PatientService\PatientLibrary\bin\Debug\net10.0\PatientLibrary.runtimeconfig.json
+C:\Users\2478502\Desktop\MediCore Frontend Backend\PatientService\PatientLibrary\bin\Debug\net10.0\PatientLibrary.dll
+C:\Users\2478502\Desktop\MediCore Frontend Backend\PatientService\PatientLibrary\bin\Debug\net10.0\PatientLibrary.pdb
+C:\Users\2478502\Desktop\MediCore Frontend Backend\PatientService\PatientLibrary\obj\Debug\net10.0\PatientLibrary.csproj.AssemblyReference.cache
+C:\Users\2478502\Desktop\MediCore Frontend Backend\PatientService\PatientLibrary\obj\Debug\net10.0\PatientLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\2478502\Desktop\MediCore Frontend Backend\PatientService\PatientLibrary\obj\Debug\net10.0\PatientLibrary.AssemblyInfoInputs.cache
+C:\Users\2478502\Desktop\MediCore Frontend Backend\PatientService\PatientLibrary\obj\Debug\net10.0\PatientLibrary.AssemblyInfo.cs
+C:\Users\2478502\Desktop\MediCore Frontend Backend\PatientService\PatientLibrary\obj\Debug\net10.0\PatientLibrary.csproj.CoreCompileInputs.cache
+C:\Users\2478502\Desktop\MediCore Frontend Backend\PatientService\PatientLibrary\obj\Debug\net10.0\PatientLibrary.dll
+C:\Users\2478502\Desktop\MediCore Frontend Backend\PatientService\PatientLibrary\obj\Debug\net10.0\refint\PatientLibrary.dll
+C:\Users\2478502\Desktop\MediCore Frontend Backend\PatientService\PatientLibrary\obj\Debug\net10.0\PatientLibrary.pdb
+C:\Users\2478502\Desktop\MediCore Frontend Backend\PatientService\PatientLibrary\obj\Debug\net10.0\PatientLibrary.genruntimeconfig.cache
+C:\Users\2478502\Desktop\MediCore Frontend Backend\PatientService\PatientLibrary\obj\Debug\net10.0\ref\PatientLibrary.dll

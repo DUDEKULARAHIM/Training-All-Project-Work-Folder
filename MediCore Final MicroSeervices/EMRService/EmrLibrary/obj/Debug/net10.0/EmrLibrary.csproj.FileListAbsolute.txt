@@ -1,0 +1,56 @@
+C:\Users\2478502\Desktop\MediCore using MicroService\EMRService\EmrLibrary\bin\Debug\net10.0\EmrLibrary.deps.json
+C:\Users\2478502\Desktop\MediCore using MicroService\EMRService\EmrLibrary\bin\Debug\net10.0\EmrLibrary.runtimeconfig.json
+C:\Users\2478502\Desktop\MediCore using MicroService\EMRService\EmrLibrary\bin\Debug\net10.0\EmrLibrary.dll
+C:\Users\2478502\Desktop\MediCore using MicroService\EMRService\EmrLibrary\bin\Debug\net10.0\EmrLibrary.pdb
+C:\Users\2478502\Desktop\MediCore using MicroService\EMRService\EmrLibrary\obj\Debug\net10.0\EmrLibrary.csproj.AssemblyReference.cache
+C:\Users\2478502\Desktop\MediCore using MicroService\EMRService\EmrLibrary\obj\Debug\net10.0\EmrLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\2478502\Desktop\MediCore using MicroService\EMRService\EmrLibrary\obj\Debug\net10.0\EmrLibrary.AssemblyInfoInputs.cache
+C:\Users\2478502\Desktop\MediCore using MicroService\EMRService\EmrLibrary\obj\Debug\net10.0\EmrLibrary.AssemblyInfo.cs
+C:\Users\2478502\Desktop\MediCore using MicroService\EMRService\EmrLibrary\obj\Debug\net10.0\EmrLibrary.csproj.CoreCompileInputs.cache
+C:\Users\2478502\Desktop\MediCore using MicroService\EMRService\EmrLibrary\obj\Debug\net10.0\EmrLibrary.dll
+C:\Users\2478502\Desktop\MediCore using MicroService\EMRService\EmrLibrary\obj\Debug\net10.0\refint\EmrLibrary.dll
+C:\Users\2478502\Desktop\MediCore using MicroService\EMRService\EmrLibrary\obj\Debug\net10.0\EmrLibrary.pdb
+C:\Users\2478502\Desktop\MediCore using MicroService\EMRService\EmrLibrary\obj\Debug\net10.0\EmrLibrary.genruntimeconfig.cache
+C:\Users\2478502\Desktop\MediCore using MicroService\EMRService\EmrLibrary\obj\Debug\net10.0\ref\EmrLibrary.dll
+C:\Users\2478502\Desktop\Medicore MicroService\EMRService\EmrLibrary\bin\Debug\net10.0\EmrLibrary.deps.json
+C:\Users\2478502\Desktop\Medicore MicroService\EMRService\EmrLibrary\bin\Debug\net10.0\EmrLibrary.runtimeconfig.json
+C:\Users\2478502\Desktop\Medicore MicroService\EMRService\EmrLibrary\bin\Debug\net10.0\EmrLibrary.dll
+C:\Users\2478502\Desktop\Medicore MicroService\EMRService\EmrLibrary\bin\Debug\net10.0\EmrLibrary.pdb
+C:\Users\2478502\Desktop\Medicore MicroService\EMRService\EmrLibrary\obj\Debug\net10.0\EmrLibrary.csproj.AssemblyReference.cache
+C:\Users\2478502\Desktop\Medicore MicroService\EMRService\EmrLibrary\obj\Debug\net10.0\EmrLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\2478502\Desktop\Medicore MicroService\EMRService\EmrLibrary\obj\Debug\net10.0\EmrLibrary.AssemblyInfoInputs.cache
+C:\Users\2478502\Desktop\Medicore MicroService\EMRService\EmrLibrary\obj\Debug\net10.0\EmrLibrary.AssemblyInfo.cs
+C:\Users\2478502\Desktop\Medicore MicroService\EMRService\EmrLibrary\obj\Debug\net10.0\EmrLibrary.csproj.CoreCompileInputs.cache
+C:\Users\2478502\Desktop\Medicore MicroService\EMRService\EmrLibrary\obj\Debug\net10.0\EmrLibrary.dll
+C:\Users\2478502\Desktop\Medicore MicroService\EMRService\EmrLibrary\obj\Debug\net10.0\refint\EmrLibrary.dll
+C:\Users\2478502\Desktop\Medicore MicroService\EMRService\EmrLibrary\obj\Debug\net10.0\EmrLibrary.pdb
+C:\Users\2478502\Desktop\Medicore MicroService\EMRService\EmrLibrary\obj\Debug\net10.0\EmrLibrary.genruntimeconfig.cache
+C:\Users\2478502\Desktop\Medicore MicroService\EMRService\EmrLibrary\obj\Debug\net10.0\ref\EmrLibrary.dll
+C:\Users\2478706\Desktop\MediCore\EmrService\EmrLibrary\bin\Debug\net10.0\EmrLibrary.deps.json
+C:\Users\2478706\Desktop\MediCore\EmrService\EmrLibrary\bin\Debug\net10.0\EmrLibrary.runtimeconfig.json
+C:\Users\2478706\Desktop\MediCore\EmrService\EmrLibrary\bin\Debug\net10.0\EmrLibrary.dll
+C:\Users\2478706\Desktop\MediCore\EmrService\EmrLibrary\bin\Debug\net10.0\EmrLibrary.pdb
+C:\Users\2478706\Desktop\MediCore\EmrService\EmrLibrary\obj\Debug\net10.0\EmrLibrary.csproj.AssemblyReference.cache
+C:\Users\2478706\Desktop\MediCore\EmrService\EmrLibrary\obj\Debug\net10.0\EmrLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\2478706\Desktop\MediCore\EmrService\EmrLibrary\obj\Debug\net10.0\EmrLibrary.AssemblyInfoInputs.cache
+C:\Users\2478706\Desktop\MediCore\EmrService\EmrLibrary\obj\Debug\net10.0\EmrLibrary.AssemblyInfo.cs
+C:\Users\2478706\Desktop\MediCore\EmrService\EmrLibrary\obj\Debug\net10.0\EmrLibrary.csproj.CoreCompileInputs.cache
+C:\Users\2478706\Desktop\MediCore\EmrService\EmrLibrary\obj\Debug\net10.0\EmrLibrary.dll
+C:\Users\2478706\Desktop\MediCore\EmrService\EmrLibrary\obj\Debug\net10.0\refint\EmrLibrary.dll
+C:\Users\2478706\Desktop\MediCore\EmrService\EmrLibrary\obj\Debug\net10.0\EmrLibrary.pdb
+C:\Users\2478706\Desktop\MediCore\EmrService\EmrLibrary\obj\Debug\net10.0\EmrLibrary.genruntimeconfig.cache
+C:\Users\2478706\Desktop\MediCore\EmrService\EmrLibrary\obj\Debug\net10.0\ref\EmrLibrary.dll
+C:\Users\2478502\Desktop\MediCore Frontend Backend\EMRService\EmrLibrary\bin\Debug\net10.0\EmrLibrary.deps.json
+C:\Users\2478502\Desktop\MediCore Frontend Backend\EMRService\EmrLibrary\bin\Debug\net10.0\EmrLibrary.runtimeconfig.json
+C:\Users\2478502\Desktop\MediCore Frontend Backend\EMRService\EmrLibrary\bin\Debug\net10.0\EmrLibrary.dll
+C:\Users\2478502\Desktop\MediCore Frontend Backend\EMRService\EmrLibrary\bin\Debug\net10.0\EmrLibrary.pdb
+C:\Users\2478502\Desktop\MediCore Frontend Backend\EMRService\EmrLibrary\obj\Debug\net10.0\EmrLibrary.csproj.AssemblyReference.cache
+C:\Users\2478502\Desktop\MediCore Frontend Backend\EMRService\EmrLibrary\obj\Debug\net10.0\EmrLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\2478502\Desktop\MediCore Frontend Backend\EMRService\EmrLibrary\obj\Debug\net10.0\EmrLibrary.AssemblyInfoInputs.cache
+C:\Users\2478502\Desktop\MediCore Frontend Backend\EMRService\EmrLibrary\obj\Debug\net10.0\EmrLibrary.AssemblyInfo.cs
+C:\Users\2478502\Desktop\MediCore Frontend Backend\EMRService\EmrLibrary\obj\Debug\net10.0\EmrLibrary.csproj.CoreCompileInputs.cache
+C:\Users\2478502\Desktop\MediCore Frontend Backend\EMRService\EmrLibrary\obj\Debug\net10.0\EmrLibrary.dll
+C:\Users\2478502\Desktop\MediCore Frontend Backend\EMRService\EmrLibrary\obj\Debug\net10.0\refint\EmrLibrary.dll
+C:\Users\2478502\Desktop\MediCore Frontend Backend\EMRService\EmrLibrary\obj\Debug\net10.0\EmrLibrary.pdb
+C:\Users\2478502\Desktop\MediCore Frontend Backend\EMRService\EmrLibrary\obj\Debug\net10.0\EmrLibrary.genruntimeconfig.cache
+C:\Users\2478502\Desktop\MediCore Frontend Backend\EMRService\EmrLibrary\obj\Debug\net10.0\ref\EmrLibrary.dll

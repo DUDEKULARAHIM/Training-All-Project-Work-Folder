@@ -1,0 +1,43 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "IdentityService\\IdentityService.API\\IdentityService.API.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "EMRService\\Emr.API\\Emr.API.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "PharmacyService\\Pharmacy.API\\Pharmacy.API.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "ComplianceService\\Compliance.API\\Compliance.API.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "ApiGateway\\ApiGateway.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "BillingService\\Billing.Api\\Billing.Api.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "AppointmentService\\AppointmentService.API\\AppointmentService.API.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "PatientService\\PatientService.API\\PatientService.API.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "LabService\\LabService.API\\LabService.API.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

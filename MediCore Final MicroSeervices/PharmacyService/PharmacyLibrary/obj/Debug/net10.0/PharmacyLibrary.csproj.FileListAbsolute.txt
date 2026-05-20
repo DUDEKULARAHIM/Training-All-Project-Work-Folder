@@ -1,0 +1,56 @@
+C:\Users\2478502\Desktop\MediCore using MicroService\PharmacyService\PharmacyLibrary\bin\Debug\net10.0\PharmacyLibrary.deps.json
+C:\Users\2478502\Desktop\MediCore using MicroService\PharmacyService\PharmacyLibrary\bin\Debug\net10.0\PharmacyLibrary.runtimeconfig.json
+C:\Users\2478502\Desktop\MediCore using MicroService\PharmacyService\PharmacyLibrary\bin\Debug\net10.0\PharmacyLibrary.dll
+C:\Users\2478502\Desktop\MediCore using MicroService\PharmacyService\PharmacyLibrary\bin\Debug\net10.0\PharmacyLibrary.pdb
+C:\Users\2478502\Desktop\MediCore using MicroService\PharmacyService\PharmacyLibrary\obj\Debug\net10.0\PharmacyLibrary.csproj.AssemblyReference.cache
+C:\Users\2478502\Desktop\MediCore using MicroService\PharmacyService\PharmacyLibrary\obj\Debug\net10.0\PharmacyLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\2478502\Desktop\MediCore using MicroService\PharmacyService\PharmacyLibrary\obj\Debug\net10.0\PharmacyLibrary.AssemblyInfoInputs.cache
+C:\Users\2478502\Desktop\MediCore using MicroService\PharmacyService\PharmacyLibrary\obj\Debug\net10.0\PharmacyLibrary.AssemblyInfo.cs
+C:\Users\2478502\Desktop\MediCore using MicroService\PharmacyService\PharmacyLibrary\obj\Debug\net10.0\PharmacyLibrary.csproj.CoreCompileInputs.cache
+C:\Users\2478502\Desktop\MediCore using MicroService\PharmacyService\PharmacyLibrary\obj\Debug\net10.0\PharmacyLibrary.dll
+C:\Users\2478502\Desktop\MediCore using MicroService\PharmacyService\PharmacyLibrary\obj\Debug\net10.0\refint\PharmacyLibrary.dll
+C:\Users\2478502\Desktop\MediCore using MicroService\PharmacyService\PharmacyLibrary\obj\Debug\net10.0\PharmacyLibrary.pdb
+C:\Users\2478502\Desktop\MediCore using MicroService\PharmacyService\PharmacyLibrary\obj\Debug\net10.0\PharmacyLibrary.genruntimeconfig.cache
+C:\Users\2478502\Desktop\MediCore using MicroService\PharmacyService\PharmacyLibrary\obj\Debug\net10.0\ref\PharmacyLibrary.dll
+C:\Users\2478502\Desktop\Medicore MicroService\PharmacyService\PharmacyLibrary\bin\Debug\net10.0\PharmacyLibrary.deps.json
+C:\Users\2478502\Desktop\Medicore MicroService\PharmacyService\PharmacyLibrary\bin\Debug\net10.0\PharmacyLibrary.runtimeconfig.json
+C:\Users\2478502\Desktop\Medicore MicroService\PharmacyService\PharmacyLibrary\bin\Debug\net10.0\PharmacyLibrary.dll
+C:\Users\2478502\Desktop\Medicore MicroService\PharmacyService\PharmacyLibrary\bin\Debug\net10.0\PharmacyLibrary.pdb
+C:\Users\2478502\Desktop\Medicore MicroService\PharmacyService\PharmacyLibrary\obj\Debug\net10.0\PharmacyLibrary.csproj.AssemblyReference.cache
+C:\Users\2478502\Desktop\Medicore MicroService\PharmacyService\PharmacyLibrary\obj\Debug\net10.0\PharmacyLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\2478502\Desktop\Medicore MicroService\PharmacyService\PharmacyLibrary\obj\Debug\net10.0\PharmacyLibrary.AssemblyInfoInputs.cache
+C:\Users\2478502\Desktop\Medicore MicroService\PharmacyService\PharmacyLibrary\obj\Debug\net10.0\PharmacyLibrary.AssemblyInfo.cs
+C:\Users\2478502\Desktop\Medicore MicroService\PharmacyService\PharmacyLibrary\obj\Debug\net10.0\PharmacyLibrary.csproj.CoreCompileInputs.cache
+C:\Users\2478502\Desktop\Medicore MicroService\PharmacyService\PharmacyLibrary\obj\Debug\net10.0\PharmacyLibrary.dll
+C:\Users\2478502\Desktop\Medicore MicroService\PharmacyService\PharmacyLibrary\obj\Debug\net10.0\refint\PharmacyLibrary.dll
+C:\Users\2478502\Desktop\Medicore MicroService\PharmacyService\PharmacyLibrary\obj\Debug\net10.0\PharmacyLibrary.pdb
+C:\Users\2478502\Desktop\Medicore MicroService\PharmacyService\PharmacyLibrary\obj\Debug\net10.0\PharmacyLibrary.genruntimeconfig.cache
+C:\Users\2478502\Desktop\Medicore MicroService\PharmacyService\PharmacyLibrary\obj\Debug\net10.0\ref\PharmacyLibrary.dll
+C:\Users\2478706\Desktop\MediCore\PharmacyService\PharmacyLibrary\bin\Debug\net10.0\PharmacyLibrary.deps.json
+C:\Users\2478706\Desktop\MediCore\PharmacyService\PharmacyLibrary\bin\Debug\net10.0\PharmacyLibrary.runtimeconfig.json
+C:\Users\2478706\Desktop\MediCore\PharmacyService\PharmacyLibrary\bin\Debug\net10.0\PharmacyLibrary.dll
+C:\Users\2478706\Desktop\MediCore\PharmacyService\PharmacyLibrary\bin\Debug\net10.0\PharmacyLibrary.pdb
+C:\Users\2478706\Desktop\MediCore\PharmacyService\PharmacyLibrary\obj\Debug\net10.0\PharmacyLibrary.csproj.AssemblyReference.cache
+C:\Users\2478706\Desktop\MediCore\PharmacyService\PharmacyLibrary\obj\Debug\net10.0\PharmacyLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\2478706\Desktop\MediCore\PharmacyService\PharmacyLibrary\obj\Debug\net10.0\PharmacyLibrary.AssemblyInfoInputs.cache
+C:\Users\2478706\Desktop\MediCore\PharmacyService\PharmacyLibrary\obj\Debug\net10.0\PharmacyLibrary.AssemblyInfo.cs
+C:\Users\2478706\Desktop\MediCore\PharmacyService\PharmacyLibrary\obj\Debug\net10.0\PharmacyLibrary.csproj.CoreCompileInputs.cache
+C:\Users\2478706\Desktop\MediCore\PharmacyService\PharmacyLibrary\obj\Debug\net10.0\PharmacyLibrary.dll
+C:\Users\2478706\Desktop\MediCore\PharmacyService\PharmacyLibrary\obj\Debug\net10.0\refint\PharmacyLibrary.dll
+C:\Users\2478706\Desktop\MediCore\PharmacyService\PharmacyLibrary\obj\Debug\net10.0\PharmacyLibrary.pdb
+C:\Users\2478706\Desktop\MediCore\PharmacyService\PharmacyLibrary\obj\Debug\net10.0\PharmacyLibrary.genruntimeconfig.cache
+C:\Users\2478706\Desktop\MediCore\PharmacyService\PharmacyLibrary\obj\Debug\net10.0\ref\PharmacyLibrary.dll
+C:\Users\2478502\Desktop\MediCore Frontend Backend\PharmacyService\PharmacyLibrary\bin\Debug\net10.0\PharmacyLibrary.deps.json
+C:\Users\2478502\Desktop\MediCore Frontend Backend\PharmacyService\PharmacyLibrary\bin\Debug\net10.0\PharmacyLibrary.runtimeconfig.json
+C:\Users\2478502\Desktop\MediCore Frontend Backend\PharmacyService\PharmacyLibrary\bin\Debug\net10.0\PharmacyLibrary.dll
+C:\Users\2478502\Desktop\MediCore Frontend Backend\PharmacyService\PharmacyLibrary\bin\Debug\net10.0\PharmacyLibrary.pdb
+C:\Users\2478502\Desktop\MediCore Frontend Backend\PharmacyService\PharmacyLibrary\obj\Debug\net10.0\PharmacyLibrary.csproj.AssemblyReference.cache
+C:\Users\2478502\Desktop\MediCore Frontend Backend\PharmacyService\PharmacyLibrary\obj\Debug\net10.0\PharmacyLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\2478502\Desktop\MediCore Frontend Backend\PharmacyService\PharmacyLibrary\obj\Debug\net10.0\PharmacyLibrary.AssemblyInfoInputs.cache
+C:\Users\2478502\Desktop\MediCore Frontend Backend\PharmacyService\PharmacyLibrary\obj\Debug\net10.0\PharmacyLibrary.AssemblyInfo.cs
+C:\Users\2478502\Desktop\MediCore Frontend Backend\PharmacyService\PharmacyLibrary\obj\Debug\net10.0\PharmacyLibrary.csproj.CoreCompileInputs.cache
+C:\Users\2478502\Desktop\MediCore Frontend Backend\PharmacyService\PharmacyLibrary\obj\Debug\net10.0\PharmacyLibrary.dll
+C:\Users\2478502\Desktop\MediCore Frontend Backend\PharmacyService\PharmacyLibrary\obj\Debug\net10.0\refint\PharmacyLibrary.dll
+C:\Users\2478502\Desktop\MediCore Frontend Backend\PharmacyService\PharmacyLibrary\obj\Debug\net10.0\PharmacyLibrary.pdb
+C:\Users\2478502\Desktop\MediCore Frontend Backend\PharmacyService\PharmacyLibrary\obj\Debug\net10.0\PharmacyLibrary.genruntimeconfig.cache
+C:\Users\2478502\Desktop\MediCore Frontend Backend\PharmacyService\PharmacyLibrary\obj\Debug\net10.0\ref\PharmacyLibrary.dll

@@ -1,0 +1,19 @@
+<Solution>
+  <Project Path="ApiGateway/ApiGateway.csproj" />
+  <Project Path="AppointmentService/AppointmentLibrary/AppointmentLibrary.csproj" />
+  <Project Path="AppointmentService/AppointmentService.API/AppointmentService.API.csproj" />
+  <Project Path="BillingService/Billing.Api/Billing.Api.csproj" />
+  <Project Path="BillingService/BillingLibrary/BillingLibrary.csproj" />
+  <Project Path="ComplianceService/Compliance.API/Compliance.API.csproj" />
+  <Project Path="ComplianceService/ComplianceLibrary/ComplianceLibrary.csproj" />
+  <Project Path="EMRService/Emr.API/Emr.API.csproj" />
+  <Project Path="EMRService/EmrLibrary/EmrLibrary.csproj" />
+  <Project Path="IdentityService/IdentityService.API/IdentityService.API.csproj" />
+  <Project Path="IdentityService/IdentityServiceLibrary/IdentityServiceLibrary.csproj" />
+  <Project Path="LabService/LabService.API/LabService.API.csproj" />
+  <Project Path="LabService/LabServiceLibrary/LabServiceLibrary.csproj" />
+  <Project Path="PatientService/PatientLibrary/PatientLibrary.csproj" />
+  <Project Path="PatientService/PatientService.API/PatientService.API.csproj" />
+  <Project Path="PharmacyService/Pharmacy.API/Pharmacy.API.csproj" />
+  <Project Path="PharmacyService/PharmacyLibrary/PharmacyLibrary.csproj" />
+</Solution>

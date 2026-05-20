@@ -1,0 +1,312 @@
+<div class="space-y-6">
+
+  <!-- Header -->
+  <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+    <div>
+      <h1 class="text-2xl font-bold text-slate-900 dark:text-white tracking-tight">Compliance</h1>
+      <p class="text-slate-600 dark:text-slate-400 text-sm mt-1">Compliance records and audit management</p>
+    </div>
+    <div class="flex gap-2">
+      @if (activeTab() === 'records') {
+        <button (click)="showRecordForm.set(!showRecordForm())"
+                class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-700 dark:bg-brand-500 dark:hover:bg-brand-400
+                       text-white font-semibold text-sm transition shrink-0">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"/>
+          </svg>
+          {{ showRecordForm() ? 'Cancel' : 'New Record' }}
+        </button>
+      } @else {
+        <button (click)="showAuditForm.set(!showAuditForm())"
+                class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-purple-500 hover:bg-purple-400
+                       text-slate-900 dark:text-white font-semibold text-sm transition shrink-0">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15"/>
+          </svg>
+          {{ showAuditForm() ? 'Cancel' : 'Schedule Audit' }}
+        </button>
+      }
+    </div>
+  </div>
+
+  <!-- Compliance Record Form -->
+  @if (showRecordForm()) {
+    <div class="rounded-2xl border border-brand-300 dark:border-brand-500/30 bg-white dark:bg-slate-900 p-6">
+      <h2 class="text-base font-semibold text-slate-900 dark:text-white mb-5">Create Compliance Record</h2>
+      <form [formGroup]="recordForm" (ngSubmit)="createRecord()" class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+        <div>
+          <label class="block text-xs font-medium text-slate-600 dark:text-slate-400 mb-1.5">Patient ID</label>
+          <input formControlName="patientID" type="text" placeholder="Patient UUID"
+                 class="w-full px-3 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-300 dark:border-slate-700/50
+                        text-slate-900 dark:text-slate-100 text-sm placeholder-slate-400 dark:placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-brand-500/30 focus:border-brand-500 transition"/>
+        </div>
+        <div>
+          <label class="block text-xs font-medium text-slate-600 dark:text-slate-400 mb-1.5">Compliance Type</label>
+          <select formControlName="type"
+                  class="w-full px-3 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-300 dark:border-slate-700/50
+                         text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-brand-500/30 focus:border-brand-500 transition">
+            @for (t of complianceTypes; track t.value) {
+              <option [ngValue]="t.value" class="bg-slate-800">{{ t.label }}</option>
+            }
+          </select>
+        </div>
+        <div class="sm:col-span-2">
+          <label class="block text-xs font-medium text-slate-600 dark:text-slate-400 mb-1.5">Notes (optional)</label>
+          <textarea formControlName="notes" rows="2" placeholder="Additional context…"
+                    class="w-full px-3 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-300 dark:border-slate-700/50
+                           text-slate-900 dark:text-slate-100 text-sm placeholder-slate-400 dark:placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-brand-500/30 focus:border-brand-500 transition resize-none"></textarea>
+        </div>
+        <div class="sm:col-span-2">
+          <button type="submit" [disabled]="formLoading()"
+                  class="px-5 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-700 dark:bg-brand-500 dark:hover:bg-brand-400 disabled:opacity-50
+                         text-white font-semibold text-sm transition inline-flex items-center gap-2">
+            @if (formLoading()) {
+              <svg class="w-4 h-4 animate-spin" fill="none" viewBox="0 0 24 24">
+                <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"/>
+                <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4z"/>
+              </svg>
+            }
+            {{ formLoading() ? 'Creating…' : 'Create Record' }}
+          </button>
+        </div>
+      </form>
+    </div>
+  }
+
+  <!-- Audit Form -->
+  @if (showAuditForm()) {
+    <div class="rounded-2xl border border-purple-500/30 bg-white dark:bg-slate-900 p-6">
+      <h2 class="text-base font-semibold text-slate-900 dark:text-white mb-5">Schedule Audit</h2>
+      <form [formGroup]="auditForm" (ngSubmit)="createAudit()" class="grid grid-cols-1 gap-4">
+        <div>
+          <label class="block text-xs font-medium text-slate-600 dark:text-slate-400 mb-1.5">Scope</label>
+          <input formControlName="scope" type="text" placeholder='e.g. "Patient Records Q1 2026"'
+                 maxlength="300"
+                 class="w-full px-3 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-300 dark:border-slate-700/50
+                        text-slate-900 dark:text-slate-100 text-sm placeholder-slate-400 dark:placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-purple-500/50 transition"/>
+          <p class="text-xs text-slate-500 mt-1">Audit will be created with status <span class="text-slate-300">Scheduled</span>. You can update status and add findings later.</p>
+        </div>
+        <div>
+          <button type="submit" [disabled]="formLoading()"
+                  class="px-5 py-2.5 rounded-xl bg-purple-500 hover:bg-purple-400 disabled:opacity-50
+                         text-slate-900 dark:text-white font-semibold text-sm transition inline-flex items-center gap-2">
+            @if (formLoading()) {
+              <svg class="w-4 h-4 animate-spin" fill="none" viewBox="0 0 24 24">
+                <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"/>
+                <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4z"/>
+              </svg>
+            }
+            {{ formLoading() ? 'Scheduling…' : 'Schedule Audit' }}
+          </button>
+        </div>
+      </form>
+    </div>
+  }
+
+  <!-- Tabs -->
+  <div class="flex gap-1 bg-slate-800/50 rounded-xl p-1 w-fit border border-slate-300 dark:border-slate-700/50">
+    <button (click)="activeTab.set('records')"
+            [class]="'px-4 py-2 rounded-lg text-sm font-medium transition-colors ' +
+                     (activeTab() === 'records' ? 'bg-slate-700 text-slate-900 dark:text-white shadow-sm' : 'text-slate-600 dark:text-slate-400 hover:text-slate-800 dark:text-slate-200')">
+      Compliance Records
+    </button>
+    <button (click)="activeTab.set('audits')"
+            [class]="'px-4 py-2 rounded-lg text-sm font-medium transition-colors ' +
+                     (activeTab() === 'audits' ? 'bg-slate-700 text-slate-900 dark:text-white shadow-sm' : 'text-slate-600 dark:text-slate-400 hover:text-slate-800 dark:text-slate-200')">
+      Audits
+    </button>
+  </div>
+
+  <!-- Records Tab -->
+  @if (activeTab() === 'records') {
+
+    <!-- Filter -->
+    <div class="flex flex-col sm:flex-row gap-2">
+      <input #pf type="text" placeholder="Filter by Patient ID…" [value]="patientFilter()"
+             (keydown.enter)="applyPatientFilter(pf.value)"
+             class="flex-1 px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-300 dark:border-slate-700/50
+                    text-slate-900 dark:text-slate-100 text-sm placeholder-slate-400 dark:placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-brand-500/30 focus:border-brand-500 transition"/>
+      <div class="flex gap-2">
+        <button type="button" (click)="applyPatientFilter(pf.value)"
+                class="px-4 py-2 rounded-xl bg-brand-600 hover:bg-brand-700 dark:bg-brand-500 dark:hover:bg-brand-400 text-white text-sm font-medium transition">
+          Search
+        </button>
+        @if (patientFilter()) {
+          <button type="button" (click)="pf.value = ''; clearPatientFilter()"
+                  class="px-4 py-2 rounded-xl bg-slate-700/60 hover:bg-slate-700 text-slate-200 text-sm font-medium transition">
+            Clear
+          </button>
+        }
+      </div>
+    </div>
+
+    <div class="rounded-2xl border border-slate-200 dark:border-slate-800/70 overflow-hidden">
+      <div class="px-5 py-4 bg-slate-800/30 border-b border-slate-200 dark:border-slate-800/70">
+        <h2 class="text-sm font-semibold text-slate-800 dark:text-slate-200">
+          Compliance Records <span class="text-slate-500 font-normal">({{ records().length }})</span>
+        </h2>
+      </div>
+      @if (loading()) {
+        <div class="flex items-center justify-center py-16">
+          <svg class="w-7 h-7 text-brand-600 dark:text-brand-400 animate-spin" fill="none" viewBox="0 0 24 24">
+            <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"/>
+            <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4z"/>
+          </svg>
+        </div>
+      } @else if (records().length === 0) {
+        <div class="flex items-center justify-center py-16 text-slate-500 text-sm">No compliance records found.</div>
+      } @else {
+        <div class="overflow-x-auto">
+          <table class="w-full text-sm">
+            <thead>
+              <tr class="bg-slate-800/50 text-slate-600 dark:text-slate-400 text-xs uppercase tracking-wider">
+                <th class="px-5 py-3 text-left font-medium">Patient ID</th>
+                <th class="px-5 py-3 text-left font-medium">Type</th>
+                <th class="px-5 py-3 text-left font-medium">Result</th>
+                <th class="px-5 py-3 text-left font-medium">Notes</th>
+                <th class="px-5 py-3 text-left font-medium">Date</th>
+                <th class="px-5 py-3 text-left font-medium">Update Result</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-slate-800/50">
+              @for (rec of records(); track rec.complianceID) {
+                <tr class="bg-white dark:bg-slate-900/40 hover:bg-slate-800/30 transition-colors">
+                  <td class="px-5 py-3 font-mono text-xs text-slate-600 dark:text-slate-400 truncate max-w-40">{{ rec.patientID }}</td>
+                  <td class="px-5 py-3">
+                    <span class="text-xs px-2.5 py-0.5 rounded-full bg-brand-600 dark:bg-brand-500/15 text-brand-600 dark:text-brand-400 ring-1 ring-cyan-500/30">
+                      {{ rec.type }}
+                    </span>
+                  </td>
+                  <td class="px-5 py-3">
+                    <span [class]="'text-xs px-2.5 py-0.5 rounded-full ring-1 ' + getResultClass(rec.result)">
+                      {{ rec.result }}
+                    </span>
+                  </td>
+                  <td class="px-5 py-3 text-xs text-slate-600 dark:text-slate-400 max-w-xs truncate" [title]="rec.notes || ''">
+                    {{ rec.notes || '—' }}
+                  </td>
+                  <td class="px-5 py-3 text-slate-600 dark:text-slate-400">{{ rec.date | date:'shortDate' }}</td>
+                  <td class="px-5 py-3">
+                    <select (change)="updateResult(rec, $any($event.target).value)"
+                            class="text-xs px-2 py-1.5 rounded-lg bg-slate-50 dark:bg-slate-800/60 border border-slate-300 dark:border-slate-700/50
+                                   text-slate-300 focus:outline-none focus:ring-1 focus:ring-brand-500/30 focus:border-brand-500 transition">
+                      @for (r of complianceResults; track r.value) {
+                        <option [value]="r.value" [selected]="r.label === rec.result" class="bg-slate-800">{{ r.label }}</option>
+                      }
+                    </select>
+                  </td>
+                </tr>
+              }
+            </tbody>
+          </table>
+        </div>
+      }
+    </div>
+  }
+
+  <!-- Audits Tab -->
+  @if (activeTab() === 'audits') {
+    <div class="rounded-2xl border border-slate-200 dark:border-slate-800/70 overflow-hidden">
+      <div class="px-5 py-4 bg-slate-800/30 border-b border-slate-200 dark:border-slate-800/70">
+        <h2 class="text-sm font-semibold text-slate-800 dark:text-slate-200">
+          Audits <span class="text-slate-500 font-normal">({{ audits().length }})</span>
+        </h2>
+      </div>
+      @if (auditsLoading()) {
+        <div class="flex items-center justify-center py-16">
+          <svg class="w-7 h-7 text-purple-400 animate-spin" fill="none" viewBox="0 0 24 24">
+            <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"/>
+            <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4z"/>
+          </svg>
+        </div>
+      } @else if (audits().length === 0) {
+        <div class="flex items-center justify-center py-16 text-slate-500 text-sm">No audits found.</div>
+      } @else {
+        <div class="divide-y divide-slate-800/50">
+          @for (audit of audits(); track audit.auditID) {
+            <div class="px-5 py-4 hover:bg-slate-800/20 transition-colors">
+              <div class="flex items-start justify-between gap-4">
+                <div class="space-y-1 min-w-0">
+                  <p class="text-sm font-semibold text-slate-900 dark:text-slate-100">{{ audit.scope }}</p>
+                  <p class="text-xs text-slate-500">
+                    Created by <span class="font-mono text-slate-400">{{ audit.adminID }}</span>
+                    · Scheduled: {{ audit.date | date:'medium' }}
+                  </p>
+                  @if (audit.updatedAt) {
+                    <p class="text-xs text-slate-500">Updated: {{ audit.updatedAt | date:'medium' }}</p>
+                  }
+                  @if (audit.findings) {
+                    <p class="text-xs text-slate-600 dark:text-slate-400 mt-2 whitespace-pre-wrap">
+                      <span class="text-slate-500 font-medium">Findings:</span> {{ audit.findings }}
+                    </p>
+                  }
+                </div>
+                <div class="flex flex-col items-end gap-2 shrink-0">
+                  <span [class]="'text-xs px-2.5 py-1 rounded-full ring-1 ' + getAuditStatusClass(audit.status)">
+                    {{ audit.status }}
+                  </span>
+                  <button type="button" (click)="toggleAuditEdit(audit)"
+                          class="text-xs px-2.5 py-1 rounded-lg bg-slate-700/60 hover:bg-slate-700 text-slate-200 transition">
+                    {{ expandedAuditId() === audit.auditID ? 'Cancel' : 'Edit' }}
+                  </button>
+                </div>
+              </div>
+
+              @if (expandedAuditId() === audit.auditID) {
+                <form [formGroup]="auditEditForm" (ngSubmit)="saveAuditEdit(audit)"
+                      class="mt-4 p-4 rounded-xl border border-purple-500/20 bg-purple-500/5 grid grid-cols-1 sm:grid-cols-3 gap-3">
+                  <div>
+                    <label class="block text-xs font-medium text-slate-600 dark:text-slate-400 mb-1">Status</label>
+                    <select formControlName="status"
+                            class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-300 dark:border-slate-700/50
+                                   text-slate-900 dark:text-slate-100 text-sm focus:outline-none focus:ring-2 focus:ring-purple-500/50 transition">
+                      @for (s of auditStatuses; track s.value) {
+                        <option [ngValue]="s.value" class="bg-slate-800">{{ s.label }}</option>
+                      }
+                    </select>
+                  </div>
+                  <div class="sm:col-span-2">
+                    <label class="block text-xs font-medium text-slate-600 dark:text-slate-400 mb-1">Findings (optional)</label>
+                    <textarea formControlName="findings" rows="2" placeholder="Audit findings…"
+                              class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-300 dark:border-slate-700/50
+                                     text-slate-900 dark:text-slate-100 text-sm placeholder-slate-400 dark:placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-purple-500/50 transition resize-none"></textarea>
+                  </div>
+                  <div class="sm:col-span-3 flex justify-end">
+                    <button type="submit" [disabled]="formLoading()"
+                            class="px-4 py-2 rounded-xl bg-purple-500 hover:bg-purple-400 disabled:opacity-50
+                                   text-slate-900 dark:text-white font-semibold text-sm transition">
+                      {{ formLoading() ? 'Saving…' : 'Save Changes' }}
+                    </button>
+                  </div>
+                </form>
+              }
+            </div>
+          }
+        </div>
+      }
+    </div>
+  }
+</div>
+
+<!-- Toast -->
+@if (success()) {
+  <div (click)="dismissToast()"
+       class="fixed bottom-6 right-6 z-50 flex items-center gap-3 px-4 py-3 rounded-xl shadow-2xl cursor-pointer
+              border border-emerald-500/30 bg-emerald-500/20 backdrop-blur-md text-sm font-medium text-emerald-300">
+    <svg class="w-5 h-5 text-emerald-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+    </svg>
+    {{ success() }}
+  </div>
+}
+@if (error()) {
+  <div (click)="dismissToast()"
+       class="fixed bottom-6 right-6 z-50 flex items-center gap-3 px-4 py-3 rounded-xl shadow-2xl cursor-pointer
+              border border-red-500/30 bg-red-500/20 backdrop-blur-md text-sm font-medium text-red-300">
+    <svg class="w-5 h-5 text-red-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round"
+            d="M12 9v3.75m9-.75a9 9 0 11-18 0 9 9 0 0118 0zm-9 3.75h.008v.008H12v-.008z"/>
+    </svg>
+    {{ error() }}
+  </div>
+}

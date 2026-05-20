@@ -1,0 +1,56 @@
+C:\Users\2478502\Desktop\MediCore using MicroService\LabService\LabServiceLibrary\bin\Debug\net10.0\LabServiceLibrary.deps.json
+C:\Users\2478502\Desktop\MediCore using MicroService\LabService\LabServiceLibrary\bin\Debug\net10.0\LabServiceLibrary.runtimeconfig.json
+C:\Users\2478502\Desktop\MediCore using MicroService\LabService\LabServiceLibrary\bin\Debug\net10.0\LabServiceLibrary.dll
+C:\Users\2478502\Desktop\MediCore using MicroService\LabService\LabServiceLibrary\bin\Debug\net10.0\LabServiceLibrary.pdb
+C:\Users\2478502\Desktop\MediCore using MicroService\LabService\LabServiceLibrary\obj\Debug\net10.0\LabServiceLibrary.csproj.AssemblyReference.cache
+C:\Users\2478502\Desktop\MediCore using MicroService\LabService\LabServiceLibrary\obj\Debug\net10.0\LabServiceLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\2478502\Desktop\MediCore using MicroService\LabService\LabServiceLibrary\obj\Debug\net10.0\LabServiceLibrary.AssemblyInfoInputs.cache
+C:\Users\2478502\Desktop\MediCore using MicroService\LabService\LabServiceLibrary\obj\Debug\net10.0\LabServiceLibrary.AssemblyInfo.cs
+C:\Users\2478502\Desktop\MediCore using MicroService\LabService\LabServiceLibrary\obj\Debug\net10.0\LabServiceLibrary.csproj.CoreCompileInputs.cache
+C:\Users\2478502\Desktop\MediCore using MicroService\LabService\LabServiceLibrary\obj\Debug\net10.0\LabServiceLibrary.dll
+C:\Users\2478502\Desktop\MediCore using MicroService\LabService\LabServiceLibrary\obj\Debug\net10.0\refint\LabServiceLibrary.dll
+C:\Users\2478502\Desktop\MediCore using MicroService\LabService\LabServiceLibrary\obj\Debug\net10.0\LabServiceLibrary.pdb
+C:\Users\2478502\Desktop\MediCore using MicroService\LabService\LabServiceLibrary\obj\Debug\net10.0\LabServiceLibrary.genruntimeconfig.cache
+C:\Users\2478502\Desktop\MediCore using MicroService\LabService\LabServiceLibrary\obj\Debug\net10.0\ref\LabServiceLibrary.dll
+C:\Users\2478502\Desktop\Medicore MicroService\LabService\LabServiceLibrary\bin\Debug\net10.0\LabServiceLibrary.deps.json
+C:\Users\2478502\Desktop\Medicore MicroService\LabService\LabServiceLibrary\bin\Debug\net10.0\LabServiceLibrary.runtimeconfig.json
+C:\Users\2478502\Desktop\Medicore MicroService\LabService\LabServiceLibrary\bin\Debug\net10.0\LabServiceLibrary.dll
+C:\Users\2478502\Desktop\Medicore MicroService\LabService\LabServiceLibrary\bin\Debug\net10.0\LabServiceLibrary.pdb
+C:\Users\2478502\Desktop\Medicore MicroService\LabService\LabServiceLibrary\obj\Debug\net10.0\LabServiceLibrary.csproj.AssemblyReference.cache
+C:\Users\2478502\Desktop\Medicore MicroService\LabService\LabServiceLibrary\obj\Debug\net10.0\LabServiceLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\2478502\Desktop\Medicore MicroService\LabService\LabServiceLibrary\obj\Debug\net10.0\LabServiceLibrary.AssemblyInfoInputs.cache
+C:\Users\2478502\Desktop\Medicore MicroService\LabService\LabServiceLibrary\obj\Debug\net10.0\LabServiceLibrary.AssemblyInfo.cs
+C:\Users\2478502\Desktop\Medicore MicroService\LabService\LabServiceLibrary\obj\Debug\net10.0\LabServiceLibrary.csproj.CoreCompileInputs.cache
+C:\Users\2478502\Desktop\Medicore MicroService\LabService\LabServiceLibrary\obj\Debug\net10.0\LabServiceLibrary.dll
+C:\Users\2478502\Desktop\Medicore MicroService\LabService\LabServiceLibrary\obj\Debug\net10.0\refint\LabServiceLibrary.dll
+C:\Users\2478502\Desktop\Medicore MicroService\LabService\LabServiceLibrary\obj\Debug\net10.0\LabServiceLibrary.pdb
+C:\Users\2478502\Desktop\Medicore MicroService\LabService\LabServiceLibrary\obj\Debug\net10.0\LabServiceLibrary.genruntimeconfig.cache
+C:\Users\2478502\Desktop\Medicore MicroService\LabService\LabServiceLibrary\obj\Debug\net10.0\ref\LabServiceLibrary.dll
+C:\Users\2478706\Desktop\MediCore\LabService\LabServiceLibrary\bin\Debug\net10.0\LabServiceLibrary.deps.json
+C:\Users\2478706\Desktop\MediCore\LabService\LabServiceLibrary\bin\Debug\net10.0\LabServiceLibrary.runtimeconfig.json
+C:\Users\2478706\Desktop\MediCore\LabService\LabServiceLibrary\bin\Debug\net10.0\LabServiceLibrary.dll
+C:\Users\2478706\Desktop\MediCore\LabService\LabServiceLibrary\bin\Debug\net10.0\LabServiceLibrary.pdb
+C:\Users\2478706\Desktop\MediCore\LabService\LabServiceLibrary\obj\Debug\net10.0\LabServiceLibrary.csproj.AssemblyReference.cache
+C:\Users\2478706\Desktop\MediCore\LabService\LabServiceLibrary\obj\Debug\net10.0\LabServiceLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\2478706\Desktop\MediCore\LabService\LabServiceLibrary\obj\Debug\net10.0\LabServiceLibrary.AssemblyInfoInputs.cache
+C:\Users\2478706\Desktop\MediCore\LabService\LabServiceLibrary\obj\Debug\net10.0\LabServiceLibrary.AssemblyInfo.cs
+C:\Users\2478706\Desktop\MediCore\LabService\LabServiceLibrary\obj\Debug\net10.0\LabServiceLibrary.csproj.CoreCompileInputs.cache
+C:\Users\2478706\Desktop\MediCore\LabService\LabServiceLibrary\obj\Debug\net10.0\LabServiceLibrary.dll
+C:\Users\2478706\Desktop\MediCore\LabService\LabServiceLibrary\obj\Debug\net10.0\refint\LabServiceLibrary.dll
+C:\Users\2478706\Desktop\MediCore\LabService\LabServiceLibrary\obj\Debug\net10.0\LabServiceLibrary.pdb
+C:\Users\2478706\Desktop\MediCore\LabService\LabServiceLibrary\obj\Debug\net10.0\LabServiceLibrary.genruntimeconfig.cache
+C:\Users\2478706\Desktop\MediCore\LabService\LabServiceLibrary\obj\Debug\net10.0\ref\LabServiceLibrary.dll
+C:\Users\2478502\Desktop\MediCore Frontend Backend\LabService\LabServiceLibrary\bin\Debug\net10.0\LabServiceLibrary.deps.json
+C:\Users\2478502\Desktop\MediCore Frontend Backend\LabService\LabServiceLibrary\bin\Debug\net10.0\LabServiceLibrary.runtimeconfig.json
+C:\Users\2478502\Desktop\MediCore Frontend Backend\LabService\LabServiceLibrary\bin\Debug\net10.0\LabServiceLibrary.dll
+C:\Users\2478502\Desktop\MediCore Frontend Backend\LabService\LabServiceLibrary\bin\Debug\net10.0\LabServiceLibrary.pdb
+C:\Users\2478502\Desktop\MediCore Frontend Backend\LabService\LabServiceLibrary\obj\Debug\net10.0\LabServiceLibrary.csproj.AssemblyReference.cache
+C:\Users\2478502\Desktop\MediCore Frontend Backend\LabService\LabServiceLibrary\obj\Debug\net10.0\LabServiceLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\2478502\Desktop\MediCore Frontend Backend\LabService\LabServiceLibrary\obj\Debug\net10.0\LabServiceLibrary.AssemblyInfoInputs.cache
+C:\Users\2478502\Desktop\MediCore Frontend Backend\LabService\LabServiceLibrary\obj\Debug\net10.0\LabServiceLibrary.AssemblyInfo.cs
+C:\Users\2478502\Desktop\MediCore Frontend Backend\LabService\LabServiceLibrary\obj\Debug\net10.0\LabServiceLibrary.csproj.CoreCompileInputs.cache
+C:\Users\2478502\Desktop\MediCore Frontend Backend\LabService\LabServiceLibrary\obj\Debug\net10.0\LabServiceLibrary.dll
+C:\Users\2478502\Desktop\MediCore Frontend Backend\LabService\LabServiceLibrary\obj\Debug\net10.0\refint\LabServiceLibrary.dll
+C:\Users\2478502\Desktop\MediCore Frontend Backend\LabService\LabServiceLibrary\obj\Debug\net10.0\LabServiceLibrary.pdb
+C:\Users\2478502\Desktop\MediCore Frontend Backend\LabService\LabServiceLibrary\obj\Debug\net10.0\LabServiceLibrary.genruntimeconfig.cache
+C:\Users\2478502\Desktop\MediCore Frontend Backend\LabService\LabServiceLibrary\obj\Debug\net10.0\ref\LabServiceLibrary.dll
